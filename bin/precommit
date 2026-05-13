@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Local precommit gate. Mirrors the PR-only CI workflow.
+#   - rubocop (lint, with .rubocop_todo.yml grandfathering legacy violations)
+#   - rspec   (tests)
+# Exits non-zero on first failure so developers can fix and re-run.
+
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+echo "==> rubocop"
+bundle exec rubocop
+
+echo "==> rspec"
+bundle exec rspec
+
+echo "==> precommit OK"

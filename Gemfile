@@ -19,3 +19,8 @@ group :test do
   gem 'simplecov'
   gem 'webmock'
 end
+
+group :development do
+  gem 'rubocop', '~> 1.50', require: false
+  gem 'rubocop-rspec', '~> 2.20', require: false
+end
