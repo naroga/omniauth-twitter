@@ -3,3 +3,7 @@
 Gemfile.lock
 pkg/*
 coverage
+
+# Local agent toolkit working files (per-developer; not shared).
+.claude/stories/
+.claude/agent-memory/
